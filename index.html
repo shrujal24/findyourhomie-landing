@@ -4,25 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>findyourhomie — building vibes</title>
-<meta name="description" content="Rooms and roommates matched on lifestyle, food and vibe — not just rent. Moving in soon.">
+<meta name="description" content="Rooms and roommates matched on lifestyle, food and vibe — not just rent. Join the waitlist.">
 <meta property="og:title" content="findyourhomie — building vibes 🏡">
-<meta property="og:description" content="Rooms and roommates matched on lifestyle, food and vibe — not just rent. Moving in soon.">
+<meta property="og:description" content="Rooms and roommates matched on lifestyle, food and vibe — not just rent. Join the waitlist.">
 <meta property="og:url" content="https://findyourhomie.app">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0E8C80">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230E8C80'/%3E%3Cpath d='M14 34 32 18l18 16' fill='none' stroke='%23FFF8EE' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M24 40q8 7 16 0' fill='none' stroke='%23FF6B5B' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#037A76">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAABIFBMVEUDcm4AAAD8+PMAa2dJlpLo6+UviYX3bk////8JdXFVqqoAVVURenUhgHx/f3+IuLP2cFAYfXkdgX1Il5TPblMEfHgHc3AAqqoA//8xi4ktiYYsiYVNlZB1ramSu7m5blaqqqquzcn/+PgAYl4Db2wvb2Yod3FHl5RkpaF9sq6XvLy1ycm00s7N29fV4t3w6OgAfz8AqlUqf38rg3swhYUtiYI6kIo6kY5HbmNKcWZCiopJmZNboZ5doZxmb2B/tbV///+YbliAtLCexcC2trat0NCw0dHatrbC2dXe5eDk5OQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC5kNqxAAAAYHRSTlP9AP/+/P/5/wXPAwOS/wL//6D1jf8HWgMBW47JIv8n/wP/Jf+h///Lhv8VKf8k/yIEAxIjFSdck///LlrM//8mAv+F/wcWJwf//xMAAAAAAAAAAAAAAAAAAAAAAAAAAABZLOErAAABh0lEQVR42nWTh3KDMAyGJRzAjDYBspvZ7NV0773b93+gyjYkBtL/Dp/x/50kgwQoVT9GnDd8B0iOXz1HPFEGglz3EZ+aoMm/QKxsARd5BBn5X+glgIuLA8jJaWFNAS52LHHCssitiAGUvxNKO8whLaoD6h4X8ZllGmaWcN69Orgoy2cFwzCsbAgfa4AtSAEsBZ1RDX4KYFYqj49wCjrA2oaZSlSBqg4MirQaBY2owlADYGZItbfEEBwN6NNTPBLLplQnISVAehiMBdHPfdYYoPQMvmWMXYC6AIMlbXdGiMtnlig4U4UATLi2yzdd+xHMDeBAoANlu2STBLCngADudOBF+KWuBlwC1wFWFsBIA34BIx0QScYMfhIgor+5VncrxJV3R/QWR2DhCqlhXlVDvvVnyc1Ye1mUmym6wD1+Lw+Z1irxfkIm4DMeFmCnrDV1NLV97x/CWtBEyMEhYpKfioOV8NXo9ZBPw4wfcelvh/fzSrebHXm4AZDTGH40AjX+QWOO6HHl/AFKRRZynRVMmAAAAABJRU5ErkJggg==">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --teal: #0E8C80;
+    --logo: url("data:image/png;base64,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");
+    --teal: #037A76;
+    --teal-dark: #02625F;
     --teal-soft: #D5EFEC;
-    --coral: #FF6B5B;
-    --marigold: #F5A524;
+    --coral: #FF6E50;
     --navy: #1F2A44;
     --muted: #5B6478;
-    --cream: #FFF8EE;
+    --cream: #FCF6F2;
     --card: #FFFFFF;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -36,17 +37,18 @@
     flex-direction: column;
     overflow-x: hidden;
   }
-  /* soft background blobs */
   .blob { position: fixed; border-radius: 50%; filter: blur(60px); opacity: .45; z-index: 0; pointer-events: none; }
   .blob.one { width: 420px; height: 420px; background: var(--teal-soft); top: -120px; right: -120px; }
-  .blob.two { width: 320px; height: 320px; background: #FFD9D3; bottom: -100px; left: -100px; }
+  .blob.two { width: 320px; height: 320px; background: #FFD9D0; bottom: -100px; left: -100px; }
 
   header, main, footer { position: relative; z-index: 1; }
   header { padding: 24px 20px; display: flex; justify-content: center; }
-  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); }
-  .logo-mark { width: 40px; height: 40px; }
-  .logo-text { font-family: "Bricolage Grotesque", sans-serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
-  .logo-text span { color: var(--teal); }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  .mark { display: block; background: var(--logo) center / contain no-repeat; }
+  .logo .mark { width: 40px; height: 40px; }
+  .wordmark { font-family: "Nunito", system-ui, sans-serif; font-weight: 900; font-size: 24px; letter-spacing: -0.01em; line-height: 1; }
+  .wordmark .fy { color: var(--teal); }
+  .wordmark .hm { color: var(--coral); }
 
   main {
     flex: 1;
@@ -55,14 +57,14 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 24px 20px 48px;
+    padding: 16px 20px 40px;
     max-width: 720px;
     margin: 0 auto;
     width: 100%;
   }
 
-  .house-wrap { position: relative; width: 220px; height: 190px; margin-bottom: 28px; }
-  .house { width: 140px; height: 140px; position: absolute; left: 40px; top: 30px; animation: bob 3.2s ease-in-out infinite; }
+  .hero-mark { position: relative; width: 220px; height: 184px; margin-bottom: 24px; }
+  .hero-mark .mark { width: 132px; height: 132px; position: absolute; left: 44px; top: 26px; animation: bob 3.2s ease-in-out infinite; filter: drop-shadow(4px 6px 0 rgba(31,42,68,.18)); }
   .chip {
     position: absolute;
     background: var(--card);
@@ -75,14 +77,14 @@
     box-shadow: 3px 3px 0 var(--navy);
     animation: float 4s ease-in-out infinite;
   }
-  .chip.a { top: 0; left: -40px; animation-delay: 0s; }
+  .chip.a { top: 0; left: -40px; }
   .chip.b { top: 18px; right: -48px; animation-delay: .8s; background: #FFF1D6; }
-  .chip.c { bottom: 8px; left: -54px; animation-delay: 1.6s; background: #FFE3DF; }
+  .chip.c { bottom: 8px; left: -54px; animation-delay: 1.6s; background: #FFE3DC; }
   .chip.d { bottom: -6px; right: -34px; animation-delay: 2.4s; background: var(--teal-soft); }
 
   .badge {
     display: inline-flex; align-items: center; gap: 8px;
-    background: var(--teal-soft); color: var(--teal);
+    background: var(--teal-soft); color: var(--teal-dark);
     font-weight: 600; font-size: 13px;
     padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
   }
@@ -101,42 +103,75 @@
     content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 10px;
     background: var(--coral); opacity: .35; border-radius: 6px; z-index: -1;
   }
-  .sub { font-size: clamp(16px, 3.6vw, 19px); color: var(--muted); max-width: 520px; line-height: 1.55; margin-bottom: 30px; }
+  .sub { font-size: clamp(16px, 3.6vw, 19px); color: var(--muted); max-width: 520px; line-height: 1.55; margin-bottom: 28px; }
   .sub strong { color: var(--navy); }
 
-  .progress { width: 100%; max-width: 360px; margin-bottom: 30px; }
-  .progress-top { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
-  .bar { height: 12px; background: #E9E2D6; border-radius: 999px; overflow: hidden; border: 1.5px solid var(--navy); }
-  .fill { height: 100%; width: 0; background: linear-gradient(90deg, var(--teal), var(--coral)); border-radius: 999px; animation: load 2.4s ease-out forwards; }
-  .status { font-size: 13px; color: var(--muted); margin-top: 8px; min-height: 18px; }
-
-  .btn {
-    display: inline-flex; align-items: center; gap: 10px;
-    background: var(--teal); color: #fff; text-decoration: none;
-    font-weight: 600; font-size: 16px;
-    padding: 14px 24px; border-radius: 14px;
+  /* waitlist */
+  .waitlist {
+    width: 100%; max-width: 460px;
+    background: var(--card);
     border: 2px solid var(--navy);
-    box-shadow: 4px 4px 0 var(--navy);
-    transition: transform .15s ease, box-shadow .15s ease;
+    border-radius: 20px;
+    box-shadow: 5px 5px 0 var(--navy);
+    padding: 22px 20px 18px;
+    margin-bottom: 26px;
+    text-align: left;
   }
-  .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--navy); }
-  .btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--navy); }
-  .btn svg { width: 20px; height: 20px; }
+  .waitlist h2 { font-family: "Bricolage Grotesque", sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 4px; }
+  .waitlist .lead { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+  .row { display: flex; gap: 10px; }
+  .row input[type=email] {
+    flex: 1; min-width: 0;
+    font: inherit; font-size: 16px;
+    padding: 13px 14px;
+    border: 2px solid var(--navy); border-radius: 12px;
+    background: var(--cream); color: var(--navy);
+    outline: none;
+  }
+  .row input[type=email]:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(3,122,118,.2); }
+  .row button {
+    font: inherit; font-weight: 600; font-size: 15px;
+    padding: 13px 18px; white-space: nowrap; cursor: pointer;
+    color: #fff; background: var(--teal);
+    border: 2px solid var(--navy); border-radius: 12px;
+    box-shadow: 3px 3px 0 var(--navy);
+    transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .row button:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--navy); background: var(--teal-dark); }
+  .row button:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--navy); }
+  .row button[disabled] { opacity: .7; cursor: wait; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .msg { font-size: 14px; min-height: 20px; margin-top: 10px; font-weight: 500; }
+  .msg.err { color: #B4321F; }
+  .msg.ok { color: var(--teal-dark); }
+  .fine { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  .done { display: none; text-align: center; padding: 6px 0 4px; }
+  .done .big { font-size: 40px; line-height: 1; margin-bottom: 8px; }
+  .done h2 { margin-bottom: 6px; }
+  .done p { font-size: 14px; color: var(--muted); }
+  .waitlist.is-done form { display: none; }
+  .waitlist.is-done .done { display: block; }
+
+  .ig { display: inline-flex; align-items: center; gap: 8px; color: var(--teal-dark); font-weight: 600; text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; }
+  .ig:hover { background: var(--teal-soft); }
+  .ig svg { width: 20px; height: 20px; }
 
   footer { text-align: center; padding: 20px; font-size: 13px; color: var(--muted); }
 
-  @keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-10px) rotate(2deg); } }
+  @keyframes bob { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-10px) rotate(3deg); } }
   @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
   @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(.7); } }
-  @keyframes load { to { width: 72%; } }
 
+  @media (max-width: 480px) {
+    .row { flex-direction: column; }
+    .row button { width: 100%; }
+  }
   @media (max-width: 420px) {
     .chip { font-size: 12px; padding: 5px 10px; }
     .chip.a { left: -22px; } .chip.b { right: -26px; } .chip.c { left: -30px; } .chip.d { right: -18px; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
-    .fill { width: 72%; }
   }
 </style>
 </head>
@@ -146,28 +181,14 @@
 
   <header>
     <a class="logo" href="/" aria-label="findyourhomie home">
-      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
-        <rect width="64" height="64" rx="16" fill="#0E8C80"/>
-        <path d="M14 34 32 18l18 16" fill="none" stroke="#FFF8EE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M24 40q8 7 16 0" fill="none" stroke="#FF6B5B" stroke-width="5" stroke-linecap="round"/>
-      </svg>
-      <span class="logo-text">findyour<span>homie</span></span>
+      <span class="mark" aria-hidden="true"></span>
+      <span class="wordmark"><span class="fy">findyour</span><span class="hm">homie</span></span>
     </a>
   </header>
 
   <main>
-    <div class="house-wrap" aria-hidden="true">
-      <svg class="house" viewBox="0 0 140 140">
-        <path d="M20 66 70 22l50 44v56a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6Z" fill="#FFFFFF" stroke="#1F2A44" stroke-width="4" stroke-linejoin="round"/>
-        <path d="M10 70 70 16l60 54" fill="none" stroke="#0E8C80" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect x="56" y="86" width="28" height="42" rx="4" fill="#FF6B5B" stroke="#1F2A44" stroke-width="4"/>
-        <circle cx="77" cy="108" r="2.6" fill="#1F2A44"/>
-        <rect x="32" y="78" width="16" height="16" rx="3" fill="#FFF1D6" stroke="#1F2A44" stroke-width="3.5"/>
-        <rect x="92" y="78" width="16" height="16" rx="3" fill="#FFF1D6" stroke="#1F2A44" stroke-width="3.5"/>
-        <path d="M58 64q12 9 24 0" fill="none" stroke="#1F2A44" stroke-width="4" stroke-linecap="round"/>
-        <circle cx="60" cy="54" r="3" fill="#1F2A44"/>
-        <circle cx="80" cy="54" r="3" fill="#1F2A44"/>
-      </svg>
+    <div class="hero-mark" aria-hidden="true">
+      <span class="mark"></span>
       <span class="chip a">🌱 veg kitchen</span>
       <span class="chip b">☕ chai &gt; coffee</span>
       <span class="chip c">🌙 night owl</span>
@@ -180,13 +201,30 @@
 
     <p class="sub">We're setting up a place where you find the room <strong>and</strong> the right roommate — matched on lifestyle, food and vibe, not just rent. <strong>Moving in soon.</strong></p>
 
-    <div class="progress" role="img" aria-label="Build progress">
-      <div class="progress-top"><span>Assembling your new home</span><span id="pct">0%</span></div>
-      <div class="bar"><div class="fill"></div></div>
-      <p class="status" id="status">Painting the walls…</p>
-    </div>
+    <section class="waitlist" id="waitlist" aria-labelledby="wl-title">
+      <form id="wl-form" novalidate>
+        <h2 id="wl-title">Get early access</h2>
+        <p class="lead">Join the waitlist and be the first to find your homie when we launch.</p>
+        <div class="row">
+          <label for="wl-email" class="hp">Email address</label>
+          <input id="wl-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required maxlength="254">
+          <button type="submit" id="wl-btn">Join the waitlist</button>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="wl-company">Company</label>
+          <input id="wl-company" name="company" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <p class="msg" id="wl-msg" role="status" aria-live="polite"></p>
+        <p class="fine">We'll only email you about findyourhomie's launch. No spam, unsubscribe anytime.</p>
+      </form>
+      <div class="done" tabindex="-1" id="wl-done">
+        <div class="big">🎉</div>
+        <h2>You're on the list!</h2>
+        <p>We'll email you as soon as findyourhomie opens its doors.</p>
+      </div>
+    </section>
 
-    <a class="btn" href="https://www.instagram.com/findyourhomie.app/" target="_blank" rel="noopener">
+    <a class="ig" href="https://www.instagram.com/findyourhomie.app/" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
       Follow the build on Instagram
     </a>
@@ -196,20 +234,49 @@
 
 <script>
   (function () {
-    var pct = document.getElementById('pct');
-    var status = document.getElementById('status');
-    var target = 72, n = 0;
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) { pct.textContent = target + '%'; }
-    else {
-      var t = setInterval(function () {
-        n += 2; pct.textContent = Math.min(n, target) + '%';
-        if (n >= target) clearInterval(t);
-      }, 66);
+    var ENDPOINT = 'https://script.google.com/macros/s/AKfycbyhhuwlaL03_TEfhmbFVlS8hxmTc2-naHcF_BtBRxtY6d_jgqpTdLi6sSB8z_cpHqka/exec';
+    var EMAIL_RE = /^[a-z0-9][a-z0-9._%+-]*@[a-z0-9-]+(\.[a-z0-9-]+)*\.[a-z]{2,}$/;
+    var box = document.getElementById('waitlist');
+    var form = document.getElementById('wl-form');
+    var input = document.getElementById('wl-email');
+    var btn = document.getElementById('wl-btn');
+    var msg = document.getElementById('wl-msg');
+    var hp = document.getElementById('wl-company');
+
+    function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+    if (store('fyh_waitlist') === '1') box.classList.add('is-done');
+
+    function say(text, kind) { msg.textContent = text; msg.className = 'msg' + (kind ? ' ' + kind : ''); }
+    function done() {
+      store('fyh_waitlist', '1');
+      box.classList.add('is-done');
+      document.getElementById('wl-done').focus();
     }
-    var lines = ['Painting the walls…', 'Stocking the chai…', 'Matching vibes…', 'Hiding the dirty dishes…', 'Fluffing the pillows…', 'Checking roommate red flags…'];
-    var i = 0;
-    setInterval(function () { i = (i + 1) % lines.length; status.textContent = lines[i]; }, 2200);
+
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var email = input.value.trim().toLowerCase();
+      if (!EMAIL_RE.test(email) || email.length > 254) {
+        say('Please enter a valid email address.', 'err');
+        input.focus();
+        return;
+      }
+      var body = new URLSearchParams({ email: email, company: hp.value, source: 'landing' });
+      btn.disabled = true; btn.textContent = 'Joining…'; say('');
+      fetch(ENDPOINT, { method: 'POST', body: body })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (data && data.ok) { done(); }
+          else { say('That email doesn\'t look right. Please check it and try again.', 'err'); }
+        })
+        .catch(function () {
+          // Fallback when the response can't be read (e.g. blocked by the browser): send without reading the reply.
+          return fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: body })
+            .then(done)
+            .catch(function () { say('Couldn\'t connect. Please check your internet and try again.', 'err'); });
+        })
+        .finally(function () { btn.disabled = false; btn.textContent = 'Join the waitlist'; });
+    });
   })();
 </script>
 </body>
